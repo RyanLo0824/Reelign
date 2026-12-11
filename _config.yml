@@ -1,0 +1,31 @@
+# Site settings. Edit the text in quotes only, and keep the quotes.
+title: "Reelign"
+description: "Reelign is developing a medical device to improve wrist fracture treatment in the emergency department."
+url: "https://reelign.tech"
+baseurl: ""
+
+# Contact details shown in the footer and on the Contact page.
+# TODO: replace the email address with the final one.
+email: "info@reelign.com"
+location: "Vancouver, BC, Canada"
+linkedin: "https://www.linkedin.com/company/reelign/"
+
+# Shown in the footer of every page.
+status_statement: "Reelign is in development. Our device is a prototype and is not approved, cleared or available for sale."
+
+# Team members are the files in the _team folder.
+collections:
+  team:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+markdown: kramdown
+
+exclude:
+  - README.md
+  - .gitignore
