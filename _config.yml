@@ -2,7 +2,7 @@
 title: "Reelign"
 description: "Reelign is developing a medical device to improve wrist fracture treatment in the emergency department."
 url: "https://reelign.tech"
-baseurl: ""
+baseurl: "/reelign"
 
 # Contact details shown in the footer and on the Contact page.
 # TODO: replace the email address with the final one.
